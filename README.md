@@ -1,1 +1,1 @@
-there is nothing to say just give out from here 
+there is nothing to say just get out from here dude
